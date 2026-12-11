@@ -79,4 +79,4 @@ Source data remains subject to the provider's applicable terms. This repository 
 
 ## Development note
 
-I plan to expand on this and build it into a toolbox that will allow for an expanded use case.
+I plan to expand on this and build it into a toolbox that will allow for an expanded use case and allows for interchanging different imagery streaming services.
